@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "project": "Anti-UAV Detection (Faster R-CNN MobileNetV3-Large-FPN)",
+  "hosting_instructions": "Full-state FP32 best-validation checkpoints trained on T4 GPU are hosted via public read-only Google Drive links with SHA-256 checksums.",
+  "checkpoints": [
+    {
+      "run_name": "res_800",
+      "filename": "res_800_best.pt",
+      "url": "https://drive.google.com/file/d/194mwB_4aQ2TRUvg_dST3CU2eW0MGzjrl/view?usp=sharing",
+      "sha256": "8cfea819fb83a37d2196c8fadc7c208e8532f0f7744e6eb62c1a4bfc207960e5",
+      "size_bytes": 227057031,
+      "hosting_note": "Public read-only Google Drive link (MyDrive/CV_project/checkpoints/res_800_best.pt)"
+    },
+    {
+      "run_name": "res_480",
+      "filename": "res_480_best.pt",
+      "url": "https://drive.google.com/file/d/1pnCVO0ut1IbTOIs6yHiPbVdOiemrHgFr/view?usp=sharing",
+      "sha256": "bf3d5de79922b472ffa7079099effece461729934e8fd5963004e7bf4e6da7b8",
+      "size_bytes": 227057031,
+      "hosting_note": "Public read-only Google Drive link (MyDrive/CV_project/checkpoints/res_480_best.pt)"
+    },
+    {
+      "run_name": "res_480_small_anchor",
+      "filename": "res_480_small_anchor_best.pt",
+      "url": "https://drive.google.com/file/d/1XjNkwxsq9lLFl4T90Ou9hkDZ50f0TFBO/view?usp=sharing",
+      "sha256": "4ea2facc4803c7f0389f46c24a30078b3e1a5f328852cdcbe8d608c6c1ba6908",
+      "size_bytes": 227063851,
+      "hosting_note": "Public read-only Google Drive link (MyDrive/CV_project/checkpoints/res_480_small_anchor_best.pt)"
+    }
+  ]
+}
